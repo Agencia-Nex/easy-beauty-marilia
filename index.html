@@ -83,11 +83,11 @@
 
 .local{background:var(--linho)}.cols{display:grid;gap:16px;margin-top:48px}.cartao{background:var(--marfim-claro);border-radius:var(--r-cartao);padding:28px;box-shadow:var(--sombra-1)}.cartao h3{font:400 var(--t-h3)/1.15 var(--serif);margin-bottom:14px}.cartao address{font-style:normal;margin-bottom:22px}.cartao .acoes{display:flex;flex-direction:column;gap:6px;align-items:flex-start}.cartao .btn{width:100%;min-height:52px}.hor{width:100%;border-collapse:collapse}.hor td{padding:12px 0;border-bottom:1px solid var(--linha-clara);font-size:1.0625rem}.hor td:last-child{text-align:right;font-weight:500;white-space:nowrap}.hor tr:last-child td{border-bottom:0}.hoje{display:none;background:var(--champanhe);color:var(--chocolate);border-radius:999px;padding:1px 10px;font-size:.8125rem;margin-left:8px;font-weight:600}.hor tr.h .hoje{display:inline-block}.mapa{position:relative;border-radius:var(--r-cartao);overflow:hidden;background:var(--chocolate);color:var(--marfim);min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;text-align:center}.mapa>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.12}.mapa>*:not(img){position:relative}.mapa svg{width:44px;height:44px;fill:var(--dourado)}.mapa .btn{width:auto}@media(min-width:960px){.cols{grid-template-columns:1fr 1fr;gap:24px}.mapa{grid-column:1/-1}.cartao .btn{width:auto}.cartao .acoes{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 20px}}
 
-.cta{text-align:center;padding-block:clamp(72px,9vw,120px);isolation:isolate}.cta>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.cta .wrap{display:flex;flex-direction:column;align-items:center;gap:32px}.cta .arco{width:240px;aspect-ratio:240/320;box-shadow:var(--sombra-luz)}.cta .arco img{filter:sepia(.18) saturate(1.05)}.cta .arco::after{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(59,42,32,.12);z-index:2}.cta .arco::before{display:none}.cta h2{font:400 clamp(2.25rem,1.4rem + 3.4vw,4rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance;max-width:20ch}.cta h2 em{display:block;font-style:italic;color:var(--champanhe)}.cta .btn{width:100%;max-width:26rem;position:relative}.cta .btn::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:pulso 4s ease-out infinite;pointer-events:none}@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(227,199,155,.5)}60%,100%{box-shadow:0 0 0 22px rgba(227,199,155,0)}}.cta small{font-size:.875rem;color:var(--suave-escuro)}@media(min-width:960px){.cta .arco{width:300px;aspect-ratio:300/400}.cta .btn{width:auto}}
+.cta{text-align:center;padding-block:clamp(72px,9vw,120px);isolation:isolate}.cta>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.cta .wrap{display:flex;flex-direction:column;align-items:center;gap:32px}.cta .arco{width:240px;aspect-ratio:240/320;box-shadow:var(--sombra-luz)}.cta .arco img{filter:sepia(.18) saturate(1.05)}.cta .arco::after{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(59,42,32,.12);z-index:2}.cta .arco::before{display:none}.cta h2{font:400 clamp(2.25rem,1.4rem + 3.4vw,4rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance;max-width:20ch}.cta h2 em{display:block;font-style:italic;color:var(--champanhe)}.cta .btn{width:100%;max-width:26rem;position:relative}.cta .btn::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:pulso 4s ease-out 3;pointer-events:none}@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(227,199,155,.5)}60%,100%{box-shadow:0 0 0 22px rgba(227,199,155,0)}}.cta small{font-size:.875rem;color:var(--suave-escuro)}@media(min-width:960px){.cta .arco{width:300px;aspect-ratio:300/400}.cta .btn{width:auto}}
 
 footer{background:var(--cacau);color:var(--marfim);text-align:center;padding:72px var(--m) 112px}footer .logo{font-size:56px;margin-bottom:28px}footer p{color:var(--suave-escuro);font-size:1rem;line-height:1.7}footer .ct{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin-top:8px}footer .ct a{display:inline-flex;align-items:center;min-height:44px;color:var(--marfim)}.leg{border-top:1px solid var(--linha-escura);margin:36px auto 0;padding-top:24px;max-width:720px}.leg p{font-size:.8125rem;line-height:1.55;margin-bottom:8px}.leg a{color:var(--champanhe)}
 
-.zap{position:fixed;z-index:60;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));height:48px;min-width:48px;border-radius:999px;background:var(--chocolate);border:1px solid var(--dourado);box-shadow:var(--sombra-2);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 10px;color:var(--marfim);text-decoration:none;font-size:.9375rem;font-weight:500;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s,padding .22s;--foco:var(--champanhe)}.zap.v{opacity:1;transform:none;pointer-events:auto}.zap svg{width:26px;height:26px;fill:var(--wa)}.zap span{display:none;white-space:nowrap}@media(hover:hover) and (min-width:960px){.zap:hover,.zap:focus-visible{padding:0 18px 0 22px}.zap:hover span,.zap:focus-visible span{display:inline}}@media(prefers-reduced-motion:reduce){
+.zap{position:fixed;z-index:60;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));height:48px;min-width:48px;border-radius:999px;background:var(--chocolate);border:1px solid var(--dourado);box-shadow:var(--sombra-2);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 10px;color:var(--marfim);text-decoration:none;font-size:.9375rem;font-weight:500;opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden;transition:opacity .3s,transform .3s,padding .22s,visibility 0s .3s;--foco:var(--champanhe)}.zap.v{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition-delay:0s}.zap svg{width:26px;height:26px;fill:var(--wa)}.zap span{display:none;white-space:nowrap}@media(hover:hover) and (min-width:960px){.zap:hover,.zap:focus-visible{padding:0 18px 0 22px}.zap:hover span,.zap:focus-visible span{display:inline}}@media(prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:1ms!important}.js .rv,.js .camada{opacity:1;transform:none}.mq{width:auto;flex-wrap:wrap;justify-content:center}.faixa{height:auto;padding:16px var(--m)}.mq ul[aria-hidden]{display:none}.mq ul{flex-wrap:wrap;justify-content:center;gap:8px 0}.ouro{transform:none}.mom .a,.mom .a.b{transform:none}
 }
 .camada::before{content:"";display:block;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--dourado);margin:4px 0 22px 9px;flex:none}
@@ -103,6 +103,20 @@ html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transiti
 .cartao{display:flex;flex-direction:column}.cartao .acoes{margin-top:auto}.cartao address{margin-bottom:22px}
 @media(min-width:641px){.cartao .acoes{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 20px}.cartao .btn{width:auto}}
 footer p{text-wrap:balance}
+
+.regen .lk{color:#774C1F}.regen .lead{color:#5A4739}
+.hero .lead{color:rgba(245,234,218,.92)}
+.hero .selo{max-width:100%;flex-wrap:wrap;white-space:normal;justify-content:center;text-align:left}
+.pausa-b{position:absolute;right:max(12px,var(--m));bottom:14px;z-index:5;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha-escura);background:rgba(43,29,21,.55);color:var(--champanhe);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}
+.pausa-b:hover{border-color:var(--dourado);background:rgba(43,29,21,.8)}.pausa-b svg{width:16px;height:16px}.pausa-b .i-r{display:none}.pausa-b[aria-pressed=true] .i-p{display:none}.pausa-b[aria-pressed=true] .i-r{display:block}
+.pausa .mq,.pausa .hero::before{animation-play-state:paused}.pausa .cta .btn::after{animation:none}
+@media(prefers-reduced-motion:reduce){.pausa-b{display:none}}
+@media(max-width:959px){.hero{padding-bottom:64px}.hero-tx{position:relative}.hero-tx::before{content:"";position:absolute;inset:-20px -20px -6px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(43,29,21,.7),rgba(43,29,21,.42) 62%,transparent 82%)}}
+@media(max-width:640px){html{scroll-padding-bottom:96px}}
+@media(min-width:1100px){.hdr:not(.scrolled){background:rgba(43,29,21,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}}
+footer .leg a{display:inline-block;min-height:24px;padding-block:4px}
+main:focus{outline:none}
+@media (max-width:359px){.hero-tx h1{font-size:2.125rem}}
 </style>
 </head>
 <body>
@@ -121,7 +135,7 @@ footer p{text-wrap:balance}
  <a class="btn btn-ch btn-sm" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><span>Agendar<span class="d-only"> avaliação</span></span></a>
 </header>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 <section class="hero escuro anim" id="topo" aria-labelledby="h1">
  <canvas id="seda" aria-hidden="true"></canvas>
  <div class="wrap"><div class="hero-in">
@@ -130,13 +144,14 @@ footer p{text-wrap:balance}
    <h1 id="h1"><span class="kick">Estética regenerativa em Marília</span><span class="l1" style="display:block">A beleza começa</span><em>na autenticidade.</em></h1>
    <p class="lead">Estética avançada e regenerativa, dentro do Marília Shopping.</p>
    <div class="hero-cta">
-    <a class="btn btn-ch wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="ico" width="20" height="20"><use href="#wa"/></svg>Agendar avaliação</a>
+    <a class="btn btn-ch wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg focusable="false" aria-hidden="true" class="ico" width="20" height="20"><use href="#wa"/></svg>Agendar avaliação</a>
     <a class="btn btn-esc" href="#queixa">Descobrir o que me incomoda</a>
     <a class="lk" href="#queixa">Descobrir o que me incomoda</a>
    </div>
-   <a class="selo" href="https://www.google.com/maps/place/Easy+Beauty/@-22.1863585,-49.9669743,17z" target="_blank" rel="noopener" aria-label="Ver avaliações da Easy Beauty no Google: nota 4,9, 151 avaliações"><span class="stars" aria-hidden="true"><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg><svg><use href="#st"/></svg></span>4,9 no Google, 151 avaliações</a>
+   <a class="selo" href="https://www.google.com/maps/place/Easy+Beauty/@-22.1863585,-49.9669743,17z" target="_blank" rel="noopener" aria-label="Ver avaliações da Easy Beauty no Google: nota 4,9, 151 avaliações"><span class="stars" aria-hidden="true"><svg focusable="false" aria-hidden="true"><use href="#st"/></svg><svg focusable="false" aria-hidden="true"><use href="#st"/></svg><svg focusable="false" aria-hidden="true"><use href="#st"/></svg><svg focusable="false" aria-hidden="true"><use href="#st"/></svg><svg focusable="false" aria-hidden="true"><use href="#st"/></svg></span>4,9 no Google, 151 avaliações</a>
   </div>
  </div></div>
+<button type="button" class="pausa-b" id="pausa" aria-pressed="false" aria-label="Pausar animação"><svg class="i-p" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="i-r" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button>
 </section>
 
 <div class="faixa escuro" aria-hidden="true"><div class="mq">
@@ -175,9 +190,9 @@ footer p{text-wrap:balance}
    <ul id="lista"></ul>
    <button type="button" class="lnk mais-it" id="vermais" hidden></button>
    <p class="alive-lk" style="margin:4px 0 0"><a class="lk" href="#alive">Ou conheça o Protocolo ALIVE</a></p>
-   <div class="aviso"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.5" stroke-linecap="round"/></svg><p>Isto não é um diagnóstico. A indicação depende de avaliação profissional, e os resultados variam de pessoa para pessoa.</p></div>
+   <div class="aviso"><svg focusable="false" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.5" stroke-linecap="round"/></svg><p>Isto não é um diagnóstico. A indicação depende de avaliação profissional, e os resultados variam de pessoa para pessoa.</p></div>
   </div></div></div>
-  <div class="ferr-fim"><a class="btn btn-ch wa" id="ferr-wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="ico" width="22" height="22"><use href="#wa"/></svg><span id="ferr-wa-t">Agendar avaliação</span></a></div>
+  <div class="ferr-fim"><a class="btn btn-ch wa" id="ferr-wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg focusable="false" aria-hidden="true" class="ico" width="22" height="22"><use href="#wa"/></svg><span id="ferr-wa-t">Agendar avaliação</span></a></div>
  </div>
 </section>
 
@@ -187,22 +202,22 @@ footer p{text-wrap:balance}
   <div class="grade" id="grade">
    <article class="card alive" id="alive">
     <img src="img/serum-luz-720.webp" srcset="img/serum-luz-720.webp 720w, img/serum-luz-1400.webp 1400w" sizes="(min-width:960px) 600px, 80vw" alt="Sérum facial sob luz quente" width="1400" height="2104" style="object-position:50% 55%" loading="lazy">
-    <div class="cb"><h3>Protocolo ALIVE</h3><p>Mais do que tratar sinais: estimular, regenerar e valorizar sua beleza.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20quero%20saber%20se%20o%20Protocolo%20ALIVE%20%C3%A9%20indicado%20para%20mim." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div>
+    <div class="cb"><h3>Protocolo ALIVE</h3><p>Mais do que tratar sinais: estimular, regenerar e valorizar sua beleza.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20quero%20saber%20se%20o%20Protocolo%20ALIVE%20%C3%A9%20indicado%20para%20mim." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Protocolo ALIVE</span></a></div>
    </article>
    <article class="card"><div class="ph"><img src="img/frasco-maos-720.webp" srcset="img/frasco-maos-720.webp 720w, img/frasco-maos-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Mãos segurando um frasco de sérum" width="1400" height="2100" style="object-position:50% 55%" loading="lazy"></div>
-    <div class="cb"><h3>Bioestimulador de colágeno</h3><p>Estímulo gradual ao colágeno, no tempo da sua pele.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20bioestimulador%20de%20col%C3%A1geno." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Bioestimulador de colágeno</h3><p>Estímulo gradual ao colágeno, no tempo da sua pele.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20bioestimulador%20de%20col%C3%A1geno." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Bioestimulador de colágeno</span></a></div></article>
    <article class="card"><div class="ph"><img src="img/aparelho-facial-720.webp" srcset="img/aparelho-facial-720.webp 720w, img/aparelho-facial-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Aparelho de cuidado facial em uso" width="1400" height="933" style="object-position:72% 40%" loading="lazy"></div>
-    <div class="cb"><h3>Laser LaVieen</h3><p>Pele mais uniforme, hidratada e viçosa, com avaliação.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Laser%20LaVieen." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Laser LaVieen</h3><p>Pele mais uniforme, hidratada e viçosa, com avaliação.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Laser%20LaVieen." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Laser LaVieen</span></a></div></article>
    <article class="card"><div class="ph"><img src="img/laser-720.webp" srcset="img/laser-720.webp 720w, img/laser-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Equipamento de laser para a pele" width="1400" height="1867" style="object-position:60% 48%" loading="lazy"></div>
-    <div class="cb"><h3>Laser de CO₂ fracionado</h3><span class="pil">Em datas de agenda especial</span><p>Renovação da pele envelhecida ou danificada, com consulta às próximas datas.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20as%20pr%C3%B3ximas%20datas%20do%20Laser%20de%20CO%E2%82%82%20fracionado." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Laser de CO₂ fracionado</h3><span class="pil">Em datas de agenda especial</span><p>Renovação da pele envelhecida ou danificada, com consulta às próximas datas.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20as%20pr%C3%B3ximas%20datas%20do%20Laser%20de%20CO%E2%82%82%20fracionado." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Laser de CO₂ fracionado</span></a></div></article>
    <article class="card"><div class="ph"><img src="img/mascara-facial-720.webp" srcset="img/mascara-facial-720.webp 720w, img/mascara-facial-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Mulher com máscara facial em tons quentes" width="1400" height="2100" style="object-position:50% 52%" loading="lazy"></div>
-    <div class="cb"><h3>Peeling ATA</h3><p>Renovação das camadas da pele, com esfoliação química controlada.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Peeling%20ATA." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Peeling ATA</h3><p>Renovação das camadas da pele, com esfoliação química controlada.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Peeling%20ATA." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Peeling ATA</span></a></div></article>
    <article class="card"><div class="ph"><img src="img/labios-720.webp" srcset="img/labios-720.webp 720w, img/labios-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Lábios com brilho natural" width="1400" height="2100" style="object-position:50% 62%" loading="lazy"></div>
-    <div class="cb"><h3>Hidragloss</h3><p>Lábios com aparência mais saudável, macios e com viço.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Hidragloss." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Hidragloss</h3><p>Lábios com aparência mais saudável, macios e com viço.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20Hidragloss." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Hidragloss</span></a></div></article>
    <article class="card"><div class="ph"><img src="img/labios-perfil-720.webp" srcset="img/labios-perfil-720.webp 720w, img/labios-perfil-1400.webp 1400w" sizes="(min-width:960px) 300px, 80vw" alt="Detalhe de lábios em perfil" width="1400" height="2100" style="object-position:50% 55%" loading="lazy"></div>
-    <div class="cb"><h3>Henna labial</h3><p>Delicado e marcante na medida certa.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20henna%20labial." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Henna labial</h3><p>Delicado e marcante na medida certa.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20henna%20labial." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Henna labial</span></a></div></article>
    <article class="card faixa-m"><div class="ph"><img src="img/massagem-costas-720.webp" srcset="img/massagem-costas-720.webp 720w, img/massagem-costas-1400.webp 1400w" sizes="(min-width:960px) 560px, 80vw" alt="Massagem relaxante nas costas" width="1400" height="2100" style="object-position:50% 40%" loading="lazy"></div>
-    <div class="cb"><h3>Massagem relaxante</h3><p>Uma pausa para desacelerar e aliviar a tensão do dia.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20massagem%20relaxante." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></article>
+    <div class="cb"><h3>Massagem relaxante</h3><p>Uma pausa para desacelerar e aliviar a tensão do dia.</p><a class="lk" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20massagem%20relaxante." target="_blank" rel="noopener">Perguntar no WhatsApp<span class="sr"> sobre Massagem relaxante</span></a></div></article>
   </div>
   <div class="pontos" id="pontos" aria-hidden="true"></div>
   <p class="micro" style="text-align:center;margin-top:32px">Cada cuidado é indicado após avaliação. Os resultados variam de pessoa para pessoa.</p>
@@ -224,13 +239,13 @@ footer p{text-wrap:balance}
 
 <section class="ilha mom escuro" aria-labelledby="h-mom">
  <div class="wrap">
-  <div class="a" data-p="1"><img src="img/seda-champanhe-720.webp" srcset="img/seda-champanhe-720.webp 720w, img/seda-champanhe-1400.webp 1400w" sizes="300px" alt="Tecido de seda em tom champanhe" width="1400" height="2100" style="object-position:50% 40%" loading="lazy"></div>
+  <div class="a" data-p="1"><img src="img/seda-champanhe-720.webp" srcset="img/seda-champanhe-720.webp 720w, img/seda-champanhe-1400.webp 1400w" sizes="300px" alt="" width="1400" height="2100" style="object-position:50% 40%" loading="lazy"></div>
   <div class="txt">
    <h2 id="h-mom" class="rv">Ter um momento só seu.</h2>
    <p class="ap">Autocuidado é dedicar tempo a si mesma. Uma clínica dentro do Marília Shopping, com um espaço pensado para você parar e se cuidar.</p>
    <a class="btn btn-ch wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Reservar o meu momento</a>
   </div>
-  <div class="a b" data-p="2"><img src="img/massagem-maos-720.webp" srcset="img/massagem-maos-720.webp 720w, img/massagem-maos-1400.webp 1400w" sizes="300px" alt="Mãos em uma massagem relaxante" width="1400" height="2100" style="object-position:50% 45%" loading="lazy"></div>
+  <div class="a b" data-p="2"><img src="img/massagem-maos-720.webp" srcset="img/massagem-maos-720.webp 720w, img/massagem-maos-1400.webp 1400w" sizes="300px" alt="" width="1400" height="2100" style="object-position:50% 45%" loading="lazy"></div>
  </div>
 </section>
 
@@ -272,7 +287,7 @@ footer p{text-wrap:balance}
      <tr data-d="6"><td>Sábado<span class="hoje">Hoje</span></td><td>10h às 19h</td></tr>
      <tr data-d="0"><td>Domingo<span class="hoje">Hoje</span></td><td>13h às 18h</td></tr></tbody></table>
     <p class="micro" style="margin-top:10px">Horário do shopping; em feriados pode mudar.</p></div>
-   <div class="mapa"><img src="img/seda-champanhe-720.webp" alt="" width="720" height="1080" loading="lazy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg><p>Loja 37, dentro do Marília Shopping</p><a class="btn btn-ch" href="https://www.google.com/maps/place/Easy+Beauty/@-22.1863585,-49.9669743,17z" target="_blank" rel="noopener" aria-label="Abrir a localização da Easy Beauty no Google Maps">Abrir rota no Maps</a></div>
+   <div class="mapa"><img src="img/seda-champanhe-720.webp" alt="" width="720" height="1080" loading="lazy"><svg focusable="false" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z"/></svg><p>Loja 37, dentro do Marília Shopping</p><a class="btn btn-ch" href="https://www.google.com/maps/place/Easy+Beauty/@-22.1863585,-49.9669743,17z" target="_blank" rel="noopener" aria-label="Abrir a localização da Easy Beauty no Google Maps">Abrir rota no Maps</a></div>
   </div>
  </div>
 </section>
@@ -282,7 +297,7 @@ footer p{text-wrap:balance}
  <div class="wrap">
   <div class="arco"><img src="img/pele-luz-720.webp" srcset="img/pele-luz-720.webp 720w, img/pele-luz-1400.webp 1400w" sizes="(min-width:960px) 300px, 240px" alt="Mulher de pele negra com a pele iluminada" width="1400" height="1750" style="object-position:50% 30%" loading="lazy"></div>
   <h2 id="h-cta">Agende a sua avaliação.<em>Seu momento de cuidado começa aqui.</em></h2>
-  <a class="btn btn-ch btn-lg wa" id="cta-wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="ico" width="26" height="26"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+  <a class="btn btn-ch btn-lg wa" id="cta-wa" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg focusable="false" aria-hidden="true" class="ico" width="26" height="26"><use href="#wa"/></svg>Chamar no WhatsApp</a>
   <small>Respondemos pelo WhatsApp (14) 99739-1715</small>
  </div>
 </section>
@@ -298,7 +313,7 @@ footer p{text-wrap:balance}
  </div>
 </footer>
 
-<a class="zap" id="zap" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar com a Easy Beauty no WhatsApp"><span>Agendar avaliação</span><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<a class="zap" id="zap" href="https://wa.me/5514997391715?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Easy%20Beauty%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp, abre em nova aba"><span>Agendar avaliação</span><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
 <script>
 (function(){
@@ -341,12 +356,12 @@ mas:{n:'Massagem relaxante',f:'massagem-costas',f2:'Uma pausa para desacelerar e
 var Q=[
 ['Manchas',['ata','lav']],['Linhas finas',['lav','co2','ata']],['Flacidez',['co2','lav','bio']],['Poros e textura',['co2','ata','lav']],
 ['Marcas de acne e cicatrizes',['co2','ata']],['Estrias',['co2']],['Lábios ressecados',['hid','hen']],['Estresse e tensão',['mas']]];
-var chips=$('#chips'),sel=[],lista=$('#lista'),painel=$('#painel'),btn=$('#ferr-wa'),btnT=$('#ferr-wa-t'),ajT=$('#ajuda-t'),lim=$('#limpar'),vm=$('#vermais'),an=$('#anuncio'),expand=false;
+var PAUSED=false;var chips=$('#chips'),sel=[],lista=$('#lista'),painel=$('#painel'),btn=$('#ferr-wa'),btnT=$('#ferr-wa-t'),ajT=$('#ajuda-t'),lim=$('#limpar'),vm=$('#vermais'),an=$('#anuncio'),expand=false;
 var base='Olá! Vim pelo site da Easy Beauty e gostaria de agendar uma avaliação.';
 function lowl(a){a=a.map(function(i){return Q[i][0].toLowerCase()});return a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:a[0]||''}
-Q.forEach(function(q,i){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');b.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'+q[0];b.onclick=function(){var k=sel.indexOf(i);if(k>-1)sel.splice(k,1);else sel.push(i);b.setAttribute('aria-pressed',k<0);expand=false;draw(true)};chips.appendChild(b)});
-lim.onclick=function(){sel=[];$$('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});expand=false;draw(true)};
-vm.onclick=function(){expand=true;$$('li[hidden]',lista).forEach(function(l){l.hidden=false});vm.hidden=true};
+Q.forEach(function(q,i){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');b.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8.5l3.2 3L13 4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'+q[0];b.onclick=function(){var k=sel.indexOf(i);if(k>-1)sel.splice(k,1);else sel.push(i);b.setAttribute('aria-pressed',k<0);expand=false;draw(true)};chips.appendChild(b)});
+lim.onclick=function(){sel=[];$$('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});expand=false;draw(true);$('.chip').focus()};
+vm.onclick=function(){expand=true;var hs=$$('li[hidden]',lista);hs.forEach(function(l){l.hidden=false});vm.hidden=true;var a=hs[0]&&$('a',hs[0]);if(a)a.focus()};
 function img(f){return'img/'+f+'-720.webp'}function draw(say){
  var ord=sel.slice().sort(),res={},seq=[];
  ord.forEach(function(qi){Q[qi][1].forEach(function(t){if(!res[t]){res[t]=[];seq.push(t)}res[t].push(Q[qi][0])})});
@@ -357,11 +372,11 @@ function img(f){return'img/'+f+'-720.webp'}function draw(say){
  btn.href=WA+encodeURIComponent(msg);btn.dataset.queixas=on?lowl(sel):'';btnT.textContent=on?'Falar no WhatsApp sobre isso':'Agendar avaliação';
  if(on){
   lista.innerHTML=seq.map(function(k,i){var t=T[k],q=res[k].join(', ').toLowerCase(),lk=WA+encodeURIComponent('Olá! Vim pelo site da Easy Beauty e '+t.m+'. Minha queixa: '+lowl(sel)+'.');
-   return'<li style="--i:'+i+'"'+(i>3&&!expand?' hidden':'')+'><img src="'+img(t.f)+'" width="56" height="56" alt="" loading="lazy"><div><h4>'+t.n+'</h4><p>'+t.f2+'</p><div class="tags">'+res[k].map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'+(t.nota?'<p class="nota">'+t.nota+'</p>':'')+'</div><a class="lk" href="'+lk+'" data-queixas="'+q+'" target="_blank" rel="noopener">Perguntar sobre este</a></li>'}).join('');
-  var extra=seq.length-4;vm.hidden=!(extra>0&&!expand);vm.textContent='Ver mais '+extra;
+   return'<li style="--i:'+i+'"'+(i>3&&!expand?' hidden':'')+'><img src="'+img(t.f)+'" width="56" height="56" alt="" loading="lazy"><div><h4>'+t.n+'</h4><p>'+t.f2+'</p><div class="tags">'+res[k].map(function(x){return'<span>'+x+'</span>'}).join('')+'</div>'+(t.nota?'<p class="nota">'+t.nota+'</p>':'')+'</div><a class="lk" href="'+lk+'" data-queixas="'+q+'" target="_blank" rel="noopener">Perguntar sobre este<span class="sr">: '+t.n+'</span></a></li>'}).join('');
+  nb(lista);var extra=seq.length-4;vm.hidden=!(extra>0&&!expand);vm.textContent='Ver mais '+extra+(extra>1?' tratamentos':' tratamento');
   if(say)an.textContent='Mostrando '+seq.length+(seq.length>1?' tratamentos que podem ser indicados.':' tratamento que pode ser indicado.');
  }else if(say)an.textContent='Seleção limpa.';
-}draw(false);
+}function nb(r){$$('a[target=_blank]',r).forEach(function(a){var l=a.getAttribute('aria-label');if(l){if(!/nova aba/.test(l))a.setAttribute('aria-label',l+', abre em nova aba')}else if(!a.querySelector('.nb'))a.insertAdjacentHTML('beforeend','<span class="sr nb">, abre em nova aba</span>')})}draw(false);nb(document);
 /* eventos de medição (a instalação da Nex lê o dataLayer) */
 /* seda de luz */
 var VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
@@ -385,12 +400,12 @@ function silk(cv,stat){
  var U={};['r','m','t','l'].forEach(function(n){U[n]=gl.getUniformLocation(pr,n)});
  function size(){var w=Math.max(2,Math.round(cv.clientWidth*.5)),h=Math.max(2,Math.round(cv.clientHeight*.5));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}gl.viewport(0,0,cv.width,cv.height)}
  function draw(t,mx,my,l){size();gl.uniform2f(U.r,cv.width,cv.height);gl.uniform2f(U.m,mx,my);gl.uniform1f(U.t,t);gl.uniform1f(U.l,l);gl.drawArrays(gl.TRIANGLES,0,3)}
- return{draw:draw}}var cv=$('#seda'),S=silk(cv);
+ return{draw:draw}}var pb=$('#pausa');pb.onclick=function(){PAUSED=!PAUSED;pb.setAttribute('aria-pressed',PAUSED);pb.setAttribute('aria-label',PAUSED?'Retomar animação':'Pausar animação');document.documentElement.classList.toggle('pausa',PAUSED);if(!PAUSED&&typeof go==='function')go()};var cv=$('#seda'),S=silk(cv);
 if(!S){cv.style.display='none'}else{
  var mx=.7,my=.55,tx=.7,ty=.55,over=0,t0=performance.now(),vis=true,last=0,ang=0,arco=$('#arco');
  function still(){S.draw(3,.7,.55,.7);cv.classList.add('ok')}
  function frame(now){
-  if(!vis||document.hidden||RM.matches)return;requestAnimationFrame(frame);
+  if(!vis||document.hidden||RM.matches||PAUSED)return;requestAnimationFrame(frame);
   if(now-last<33)return;last=now;var t=(now-t0)/1000;
   if(now>over){tx=.62+.28*Math.cos(t*Math.PI*2/40);ty=.5+.22*Math.sin(t*Math.PI*2/40)}
   mx+=(tx-mx)*.06;my+=(ty-my)*.06;
